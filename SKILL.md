@@ -83,6 +83,10 @@ Do not force alternatives for a prescribed layout or minor refinement.
   eyebrow labels, boilerplate subtitles, vague marketing claims, badges with
   no decision value and decorative symbols. Keep instructions, status, error
   recovery and legally required information visible where needed.
+  Avoid middle dots (·) and em dashes (—) as routine decorative separators
+  in authored UI copy. Prefer natural sentences, grammatical punctuation or
+  spacing and grouping. Preserve punctuation needed for meaning, locale
+  conventions, official names, quotations or user-provided content.
 - Never invent testimonials, metrics, logos, user records or implemented
   features. In a private design comparison, identify synthetic data and mock
   interactions in the handoff or caption, not in the product UI. Show a
