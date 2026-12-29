@@ -41,6 +41,23 @@ content and action (not just palettes). Choose the one that best serves the
 task, content and constraints; briefly explain the choice when material.
 Do not force alternatives for a prescribed layout or minor refinement.
 
+For homepages, let the visitor's first useful encounter guide the composition.
+Possible starting points include:
+
+- Product-first: show the product or its outcome when that explains the value.
+- Action-first: offer a search, input or other meaningful action when visitors
+  arrive to do something rather than read about it.
+- Editorial: use type, content and an appropriate grid when the story or
+  collection is the main attraction.
+- Immersive: use a scene or subject-led image when atmosphere or a physical
+  experience communicates what matters.
+- Split: place copy and media beside one another when each adds meaning and
+  the balance serves the content.
+
+These are examples, not a fixed menu or required page recipe. Combine them
+or invent a different arrangement; choose alignment and section structure
+according to the content, rather than repeating the same hero or card pattern.
+
 - When references or brand materials are provided, extract relevant
   composition, typography, material and interaction principles; do not copy
   another product's distinctive assets or visual identity. Without references,
@@ -83,6 +100,10 @@ Do not force alternatives for a prescribed layout or minor refinement.
   eyebrow labels, boilerplate subtitles, vague marketing claims, badges with
   no decision value and decorative symbols. Keep instructions, status, error
   recovery and legally required information visible where needed.
+  Treat hero subtitles and supporting paragraphs as optional. Use a short
+  heading alone when it communicates enough, or add only information that
+  clarifies the product, its use, or a decision. Let sections differ in form
+  and density when their content has different purposes.
   Avoid middle dots (·) and em dashes (—) as routine decorative separators
   in authored UI copy. Prefer natural sentences, grammatical punctuation or
   spacing and grouping. Preserve punctuation needed for meaning, locale
