@@ -63,8 +63,12 @@ them with a reason, not as defaults or exclusions.
   separators. Punctuation needed for meaning or convention is fine.
 - Build hierarchy with readable text and explicit grouping. Align comparable
   amounts, units and options; keep meaningful values and status clear and
-  controls near what they change. Review spacing, contrast, type roles and
-  touch targets at actual sizes, including secondary labels. Avoid default
+  controls near what they change. Keep related items closer together than
+  distinct groups, with consistent gaps between peers. Adjust density to the
+  task and viewport, preserving whitespace that aids focus or readability;
+  inspect rendered gaps for compounded padding or optical imbalance.
+  Review spacing, contrast, type roles and touch targets at actual sizes,
+  including secondary labels. Avoid default
   tiny captions or reliance on color for meaning. Adjust the layout instead
   of shrinking typography to fit. Simplify redundant frames and competing
   accents without flattening a meaningful visual identity.
@@ -105,6 +109,7 @@ Original synthesis informed by [Gokhan Kurt's UI critique series](https://x.com/
 [Damir Sokolovsky's unslop](https://github.com/heydamir/unslop)
 (CC BY 4.0), [Impeccable](https://github.com/pbakaus/impeccable),
 [OpenAI Product Design](https://github.com/openai/plugins/tree/main/plugins/product-design/skills),
-[Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines)
+[Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines),
+[Atlassian spacing guidance](https://atlassian.design/foundations/spacing/)
 and [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 These are references, not dependencies or visual templates.
