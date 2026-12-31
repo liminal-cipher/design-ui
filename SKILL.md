@@ -1,177 +1,110 @@
 ---
 name: design-ui
 description: >-
-  Design, build, improve or review a user-facing software interface for its
-  intended users and tasks. Use for new screens, layouts, visual direction,
-  UI polish, usability and accessibility reviews, and redesigns. Do not use
-  for unrelated backend changes, copy-only proofreading or general visual art.
+  Design, build, improve or review a software interface for its users and tasks.
+  Use for new screens, visual direction, UI polish, usability, accessibility
+  and redesign. Not for unrelated backend work or copy-only editing.
 ---
 
 # Design UI
 
-Make the interface unmistakably useful for this product, not merely attractive
-or less recognisably AI-generated. Preserve the proven behaviour and identity
-of an existing product unless the user authorises a change. Follow its rules,
-design system, platform conventions and agreed scope.
+Make the product easy to understand and use, then give it character where
+character helps. Preserve proven behavior, meaningful content, accepted brand
+choices, design system, platform conventions and the agreed scope.
 
-## 1. Establish the design problem
+## Find the right problem
 
-- Identify the intended user, the primary task, what information enables that
-  task, and the relevant device, environment, brand and constraints.
-- Inspect existing screens, actual content, design tokens, shared components
-  and the interaction flow. Use a running preview or screenshot when available.
-  Distinguish directly observed problems from code-based hypotheses. For a
-  new interface, use the brief and representative content rather than inventing
-  a product history, customer evidence or capabilities.
-- Match the request: review-only means findings, not edits; targeted polish
-  means local changes; a new screen or authorised redesign allows a new
-  direction. If substantial design or behaviour changes are outside the scope,
-  present options and trade-offs before implementing. No change is a valid
-  result when a screen already works well.
+Identify the user, immediate task, setting and information needed to decide.
+For existing interfaces, inspect actual rendered screens and task states;
+identify the most consequential observed problems before editing. Review
+means findings, not implementation. Minor polish keeps the existing direction;
+a new screen or authorized redesign may reconsider it. No change is valid.
+Ask before expanding features, changing agreed behavior or scope.
 
-## 2. Choose a direction that belongs to the product
+## Choose a direction
 
-For new screens or consequential redesigns, establish a concise direction
-before implementation: the user's task, the experience's character and
-material or cultural context, its visual focal point, layout, type and colour.
-Choose concrete qualities connected to the subject rather than generic
-"modern", "clean" or "premium". Before building an open-ended new screen or
-major redesign, consider at least two genuinely different arrangements of
-content and action (not just palettes). Choose the one that best serves the
-task, content and constraints; briefly explain the choice when material.
-Do not force alternatives for a prescribed layout or minor refinement.
+For open-ended work, seek useful references from both the actual workflow
+and the product's subject, place or objects. Use a real peer product, existing
+asset or material reference when relevant and available. Extract an observation
+and a design decision, not a layout to clone; keep the existing identity.
+If evidence is unavailable, use real content and stated assumptions.
 
-For homepages, let the visitor's first useful encounter guide the composition.
-Possible starting points include:
+Consider genuinely different ways to arrange content and action before
+committing to a consequential new design. Sketch or describe the task order,
+what draws the eye and the trade-off. Choose the direction that best serves
+the brief. Do this proportionately; a minor fix does not need competing
+concepts. Preserve specifically requested choices.
 
-- Product-first: show the product or its outcome when that explains the value.
-- Action-first: offer a search, input or other meaningful action when visitors
-  arrive to do something rather than read about it.
-- Editorial: use type, content and an appropriate grid when the story or
-  collection is the main attraction.
-- Immersive: use a scene or subject-led image when atmosphere or a physical
-  experience communicates what matters.
-- Split: place copy and media beside one another when each adds meaning and
-  the balance serves the content.
+Give the useful moment a recognizable treatment when it benefits the
+product: a decisive control, object, image, typographic composition, map,
+document or meaningful data. Keep other elements quieter. It is fine for the
+task itself to be the visual center. Avoid a repeatable starter layout
+whose name and image can be swapped without changing its meaning. Familiar
+patterns, colors, cards and ornament are not inherently good or bad; use
+them with a reason, not as defaults or exclusions.
 
-These are examples, not a fixed menu or required page recipe. Combine them
-or invent a different arrangement; choose alignment and section structure
-according to the content, rather than repeating the same hero or card pattern.
+## Make the task clear
 
-- When references or brand materials are provided, extract relevant
-  composition, typography, material and interaction principles; do not copy
-  another product's distinctive assets or visual identity. Without references,
-  derive those decisions from the actual subject and user context.
-- Test for interchangeability: if replacing the product name and image
-  leaves a convincing design for an unrelated service, revisit the structure
-  and visual focus. Familiar treatments such as cream palettes, oversized
-  serif or italic headings, split heroes, and card grids are not inherently
-  wrong; keep them only if they serve this specific brief.
+- Order decisions as the user makes them. Give decision-critical information
+  (such as a price, availability or next action) clear visual priority.
+  Group it with the facts needed to choose; show secondary information where
+  it helps, or reveal it when needed. Keep relevant options, units,
+  constraints, consequences and recovery accessible. On a small screen,
+  reflow the task rather than stacking or shrinking the desktop unchanged.
+  Prefer useful scrolling to unreadable text or hiding essential information.
+- Remove repetitions before restyling. Keep text that identifies, explains
+  a choice, prevents a mistake or helps recovery. If a heading, button,
+  selected state or surrounding context already says it, do not repeat it
+  with an eyebrow, subtitle, badge, step marker or disclaimer. Keep genuinely
+  necessary instructions and commercial or legal disclosures at the point
+  they matter, and preserve accessibility names. Label actions by what
+  actually happens, not promises.
+  Group independent facts or use natural wording instead of decorative
+  separators. Punctuation needed for meaning or convention is fine.
+- Build hierarchy with readable text and explicit grouping. Align comparable
+  amounts, units and options; keep meaningful values and status clear and
+  controls near what they change. Review spacing, contrast, type roles and
+  touch targets at actual sizes, including secondary labels. Avoid default
+  tiny captions or reliance on color for meaning. Adjust the layout instead
+  of shrinking typography to fit. Simplify redundant frames and competing
+  accents without flattening a meaningful visual identity.
+- Use realistic content and meaningful states. Do not fabricate product
+  capabilities, customer records, statistics or assurances. In private
+  prototypes distinguish synthetic data and simulated actions in the
+  handoff; in a real interface disclose them where needed to avoid misleading
+  its audience, not as automatic repeated explanatory copy.
 
-- Give the most important content or action a recognisable visual moment:
-  a useful result, a document, a physical object, a distinctive illustration
-  or a meaningful data display. Put expressive detail there and keep the
-  supporting chrome quieter. Do not add a hero, KPI tiles or cards by default.
-  On a landing page, show what the service does with a subject-specific
-  composition, real product preview or concrete illustration; if no asset is
-  needed or available, use typography, layout or a meaningful native visual.
-  Avoid generic floating UI mock-ups, glossy abstractions or unrelated imagery.
-  Keep the headline and primary action legible in the first view; do not force
-  every section above the fold.
-- Let content determine structure. Use typography, grouping, alignment and
-  whitespace to make importance and relationships legible. Keep related
-  items closer than separate groups and align repeated controls and values.
-  Use lists, tables or divided sections instead of nested or identical cards
-  when the entries do not need independent surfaces. Prefer the existing
-  type and spacing scales; create shared tokens only where they help.
-- Use a deliberate type hierarchy, readable line length and text wrapping.
-  Account for real labels, longer translations, CJK typography, numbers and
-  user-generated content. Avoid applying Latin letter-spacing rules blindly.
-- Select colour and imagery for meaning, brand or deliberate atmosphere.
-  Gradients, rounded cards, shadows, expressive type, icons and motion are
-  choices, not automatic defects or requirements. Look for competing accents,
-  decorative gradients/glows, repeated pills, gratuitous icons, oversized
-  headings, inconsistent control geometry and effects on every surface.
-  Remove or revise elements that obscure hierarchy, misrepresent state or
-  have no specific purpose. Keep distinctive brand choices and meaningful
-  status cues; minimalism does not mean sacrificing information or character.
-- Write for the user's task: a heading names the section or outcome; a
-  control names its actual action. Use one term per concept. Remove redundant
-  eyebrow labels, boilerplate subtitles, vague marketing claims, badges with
-  no decision value and decorative symbols. Keep instructions, status, error
-  recovery and legally required information visible where needed.
-  Treat hero subtitles and supporting paragraphs as optional. Use a short
-  heading alone when it communicates enough, or add only information that
-  clarifies the product, its use, or a decision. Let sections differ in form
-  and density when their content has different purposes.
-  Avoid middle dots (·) and em dashes (—) as routine decorative separators
-  in authored UI copy. Prefer natural sentences, grammatical punctuation or
-  spacing and grouping. Preserve punctuation needed for meaning, locale
-  conventions, official names, quotations or user-provided content.
-- Never invent testimonials, metrics, logos, user records or implemented
-  features. In a private design comparison, identify synthetic data and mock
-  interactions in the handoff or caption, not in the product UI. Show a
-  contextual sample/demo disclosure in the interface only when requested
-  or necessary to avoid misleading its actual audience; never advertise
-  hypothetical capabilities as real.
+## Verify in use
 
-## 3. Design the interaction, not just the happy-path screenshot
+Render the actual result if possible. At relevant desktop and small-screen
+sizes, complete the primary task from start to finish, including applicable
+changed, empty, unavailable, error and confirmation states. Check that facts
+are readable and decisions and actions easy to reach, not merely fitted
+above the fold. Test semantic controls, keyboard order and visible focus,
+usable touch targets, contrast, non-color states, overflow, zoom and real
+or localized content. Use platform guidelines and existing components.
+Preserve entered work and useful feedback.
+Fix consequential failures and look again; stop when the task and chosen
+direction work, not when every surface looks novel.
 
-- Place controls close to what they affect and make the next relevant action
-  discoverable without hover. Match components to their purpose; use existing
-  component semantics and shared states. Avoid unnecessary navigation,
-  competing calls to action, duplicated controls and nested panels.
-- For applicable flows, account for loading, empty, error, success, disabled,
-  selected and long-content states. Distinguish unavailable data from zero
-  data; never hide failed operations or change their meaning. Offer a useful
-  next step and preserve the user's input or work where possible.
-- Preserve routes, events, data, labels with business meaning and existing
-  accessible interactions. Never replace a working control with decoration
-  or invent backend behaviour to fit a visual concept.
-- Respect platform accessibility and interaction guidance. Use semantic
-  elements or native equivalents, meaningful names, visible focus, logical
-  keyboard navigation, sufficient contrast, readable text, usable touch
-  targets, and non-colour status cues. Support reduced motion and zoom or
-  text scaling; do not conceal overflow or focus to make a screenshot tidy.
-  For web, consult applicable WCAG criteria when needed; Android and other
-  native platforms have their own conventions and units.
+Compare equivalent before/after states for existing work. Inspect the
+sequence of decisions, measure suspect geometry and readability, and make a
+final deletion pass: would removing this information or decoration improve
+the task without losing meaning? Report the concrete design choice, what
+was actually verified and what remains uncertain. A static mockup is not
+a working flow; passing functional checks is not visual preference, user
+research or accessibility conformance. Follow the project's engineering
+workflow and avoid unauthorized external services or new dependencies.
 
-## 4. Verify and report
+## Inspiration
 
-For implementation, render and inspect the actual changed interface if
-possible, not just its source. Compare representative before/after states
-when modifying an interface. On the rendered screen, ask what draws the
-eye first, whether that is what the user needs, and what can be removed
-without losing meaning. Check against the product's direction; refine
-specific failures rather than repeatedly redesigning. Exercise the main
-user task and affected failure/recovery states at appropriate screen sizes
-and input methods.
-Check content overflow, keyboard/focus, accessibility, and visual hierarchy;
-use existing project tests and tools, with no new paid service or dependency
-unless authorised. For a review without write permission, inspect available
-evidence and propose the smallest useful changes instead.
-
-- Report concrete findings with the screen or component, evidence, impact,
-  proposed or applied change, and verification. Prioritise blockers over
-  optional polish. Do not claim visual quality, working behaviour, accessibility
-  conformance or user acceptance solely from a static mock-up or a passing build.
-- State PASS, FAIL or NOT RUN for relevant checks with the observation or
-  reason; separate a rendered static prototype from a tested live user flow.
-  If preview is unavailable, say what was not visually verified and how to
-  check it. When the requested task is small, keep the report small.
-
-When software implementation is also in scope, use the project's applicable
-engineering workflow for requirements, tests, data integrity and handoff.
-This skill adds design-specific judgement, not another mandatory project
-lifecycle. It does not require a separate skill, tool, agent, installation,
-commit or publication.
-
-## Sources of inspiration
-
-Original synthesis informed by the design approaches of
-[deslop-ui by Grant Evans](https://github.com/gwevans/skills),
-[unslop by Damir Sokolovsky](https://github.com/heydamir/unslop)
-(CC BY 4.0), [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design),
-and [Vercel's Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines).
-For web accessibility criteria, see [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
-These are references, not dependencies; follow the actual project's requirements.
+Original synthesis informed by [Gokhan Kurt's UI critique series](https://x.com/gkurttech/status/2136014514784989589),
+[Una Kravets's unslop-ui](https://github.com/una/unslop-ui) (MIT),
+[Grant Evans's deslop-ui](https://github.com/gwevans/skills) (MIT),
+[Grant's design workflow](https://x.com/gwevans6/status/2135441238375489556),
+[Damir Sokolovsky's unslop](https://github.com/heydamir/unslop)
+(CC BY 4.0), [Impeccable](https://github.com/pbakaus/impeccable),
+[OpenAI Product Design](https://github.com/openai/plugins/tree/main/plugins/product-design/skills),
+[Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines)
+and [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
+These are references, not dependencies or visual templates.
