@@ -16,10 +16,15 @@ choices, design system, platform conventions and the agreed scope.
 
 Identify the user, immediate task, setting and information needed to decide.
 For existing interfaces, inspect actual rendered screens and task states;
-identify the most consequential observed problems before editing. Review
-means findings, not implementation. Minor polish keeps the existing direction;
-a new screen or authorized redesign may reconsider it. No change is valid.
+identify both effective visual choices and consequential problems before
+editing. Retain what works (such as composition, typography or whitespace)
+and change what improves the task; do not restyle merely to look different.
+Review means findings, not implementation. Minor polish keeps the existing
+direction; a new screen or authorised redesign may reconsider it. No change
+is valid.
 Ask before expanding features, changing agreed behavior or scope.
+For substantial redesigns, record the essential values, labels, states and
+actions to preserve; check this inventory against the finished interface.
 
 ## Choose a direction
 
@@ -61,9 +66,11 @@ them with a reason, not as defaults or exclusions.
   actually happens, not promises.
   Group independent facts or use natural wording instead of decorative
   separators. Punctuation needed for meaning or convention is fine.
-- Build hierarchy with readable text and explicit grouping. Align comparable
-  amounts, units and options; keep meaningful values and status clear and
-  controls near what they change. Keep related items closer together than
+- Resolve information priority, layout and spacing before polishing colours,
+  icons or decorative details. Build hierarchy with readable text and explicit
+  grouping. Align comparable amounts, units and options; keep meaningful
+  values and status clear and controls near what they change. Keep related
+  items closer together than
   distinct groups, with consistent gaps between peers. Adjust density to the
   task and viewport, preserving whitespace that aids focus or readability;
   inspect rendered gaps for compounded padding or optical imbalance.
@@ -110,6 +117,7 @@ Original synthesis informed by [Gokhan Kurt's UI critique series](https://x.com/
 (CC BY 4.0), [Impeccable](https://github.com/pbakaus/impeccable),
 [OpenAI Product Design](https://github.com/openai/plugins/tree/main/plugins/product-design/skills),
 [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines),
+[Yasir Noori's unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) (MIT),
 [Atlassian spacing guidance](https://atlassian.design/foundations/spacing/)
 and [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 These are references, not dependencies or visual templates.

@@ -33,11 +33,14 @@ checks and visual feedback informed the revision. Preference varied between
 designs; the comparisons do not establish general visual or usability
 superiority.
 
-The current instruction file passed the skill metadata and format checks.
-Its final wording refinements have not been independently behaviour-tested.
-Automatic activation, less capable models, cross-agent consistency and
-real-product performance remain unverified. Functional checks are not
-evidence of accessibility conformance or improved user outcomes.
+The current instructions were also evaluated on an equipment-loan dashboard
+and a clothing-repair booking page. All compared variants passed the same
+functional and data-preservation checks across three viewport widths. The
+latter comparison evaluated guidance only, not full third-party harnesses.
+The skill metadata and structure were checked. Automatic activation, less
+capable models, cross-agent consistency and real-product performance remain
+unverified. Functional checks are not evidence of accessibility conformance
+or improved user outcomes.
 
 ## Getting Started
 
